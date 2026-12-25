@@ -2,7 +2,9 @@
 
 **[Открыть карту](https://mariaborukha.github.io/umbra-clouds-2027/)** · [Скачать глобальную сетку CSV в ZIP](https://mariaborukha.github.io/umbra-clouds-2027/lat_lon_P.zip)
 
-Карта работает и без интернета. Сохраните `index.html` и откройте его в браузере. Нажмите на карту, выберите город или введите координаты. Красным очерчена полоса полных фаз, пунктиром обозначен предел частных. Переключатель «Разница» показывает, насколько обычно облачнее или яснее в момент максимума, чем в солнечный полдень.
+Карта работает и без интернета. Сохраните `index.html` и откройте его в браузере. Нажмите на карту, выберите город или введите координаты. Красным очерчена полоса полных фаз, тёмно-синим пунктиром обозначен предел частных. Переключатель «Разница» показывает, насколько обычно облачнее или яснее в момент максимума, чем в солнечный полдень.
+
+**Границы.** Фиолетовый пунктир показывает границу, на которую претендует Россия, по внешнему контуру Донецкой, Луганской, Запорожской и Херсонской областей. Точками показана международно признанная граница России и Украины на этом участке. Линия фронта не показана.
 
 **Проценты на карте** показывают среднюю общую облачность. Например, 20% означает, что облаками в среднем покрыта пятая часть площади. Такое покрытие даёт лишь приближённую оценку вероятности облака над произвольным местом в ячейке. По нему нельзя точно узнать, будет ли виден солнечный диск. Важны высота Солнца, высота и прозрачность облаков, туман, пыль и местный горизонт.
 
@@ -58,5 +60,6 @@ const value = Math.round(result.cloudCoverPct) + "%"
 
 - [Каталог NASA](https://eclipse.gsfc.nasa.gov/SEcat5/SE2001-2100.html), [элементы Бесселя](https://eclipse.gsfc.nasa.gov/SEbeselm/SEbeselm2001/SE2027Aug02Tbeselm.html), [таблица траектории](https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2027Aug02Tpath.html). Eclipse Predictions by Fred Espenak, NASA’s GSFC. На 102 точках оси совпадает полная фаза, время отличается от таблицы в пределах четырёх секунд.
 - [ERA5 hourly data on single levels](https://doi.org/10.24381/cds.adbb2d47), [WeatherBench 2](https://weatherbench2.readthedocs.io/en/latest/data-guide.html), [метаданные массива](https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-1h-360x181_equiangular_with_poles_conservative.zarr/total_cloud_cover/.zattrs). Contains modified Copernicus Climate Change Service information (2012–2021). Neither the European Commission nor ECMWF is responsible for use of this information.
-- [NASA POWER, CERES SYN1deg](https://power.larc.nasa.gov/docs/services/api/temporal/hourly/), поле CLOUD_AMT. [NOAA ISCCP H-Series](https://doi.org/10.7289/v5qz281s), поле cldamt в HGH. [Natural Earth](https://www.naturalearthdata.com/), границы стран 1:50 млн, public domain.
+- [NASA POWER, CERES SYN1deg](https://power.larc.nasa.gov/docs/services/api/temporal/hourly/), поле CLOUD_AMT. [NOAA ISCCP H-Series](https://doi.org/10.7289/v5qz281s), поле cldamt в HGH.
+- [Natural Earth](https://www.naturalearthdata.com/), границы стран 1:50 млн и [границы областей 1:10 млн](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/), public domain. Внешний контур четырёх областей упрощён и совмещён с берегами и границами на основной карте.
 - Проверка GFS выполнена на фактическом ответе API за ближайшие 16 дней. На момент сборки 24 декабря 2026 года прогноз на 2 августа 2027 года ещё не выпускался.
